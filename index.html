@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RaroMapa Brasil | Conscientização Síndromes Raras</title>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>RaroMapa Brasil</h1>
+        <p>Mês de Conscientização das Síndromes Raras - Fevereiro Lilás</p>
+    </header>
+
+    <main class="dashboard">
+        <section class="map-container card">
+            <h2>📍 Distribuição por Região</h2>
+            <div id="map"></div>
+        </section>
+
+        <section class="info-container">
+            <div class="card">
+                <h2>📊 Estatísticas de Casos</h2>
+                <div class="chart-container">
+                    <canvas id="meuGraficoCanvas"></canvas>
+                </div>
+            </div>
+            
+            <div id="detalhes-orphanet" class="card">
+                <h3>🧬 Detalhes e Ciência</h3>
+                <div id="conteudo-api">
+                    <p>Clique em um estado no mapa para ver as síndromes e dados da Wikipedia.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido para portfólio | Dados: Wikipedia API & Estimativas Genéticas</p>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <script src="js/data.js"></script>
+    <script src="js/api.js"></script>
+    <script src="js/charts.js"></script>
+    <script src="js/map.js"></script>
+    <script src="js/main.js"></script>
+
+</body>
+</html>
